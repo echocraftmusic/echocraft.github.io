@@ -53,8 +53,26 @@
   <div id="activityStatus" class="activity"><strong>Status:</strong> Ready. Nothing has been saved or published yet.</div>
 
 
-  <nav class="admin-tabs" role="tablist" aria-label="Music manager sections"><button id="releaseTab" class="btn" type="button" role="tab" data-admin-tab="releases" aria-selected="true" aria-controls="releaseWorkspace">Releases &amp; Themes</button><button id="purchaseTab" class="btn" type="button" role="tab" data-admin-tab="purchase" aria-selected="false" aria-controls="purchaseWorkspace">Purchase Files</button></nav>
+  <nav class="admin-tabs" role="tablist" aria-label="Music manager sections"><button id="releaseTab" class="btn" type="button" role="tab" data-admin-tab="releases" aria-selected="true" aria-controls="releaseWorkspace">Releases &amp; Themes</button><button id="purchaseTab" class="btn" type="button" role="tab" data-admin-tab="purchase" aria-selected="false" aria-controls="purchaseWorkspace">Purchase Files</button><button id="quickReleaseTab" class="btn" type="button" role="tab" data-admin-tab="quick-release" aria-selected="false" aria-controls="quickReleaseWorkspace">Release Manager</button></nav>
   <section id="purchaseWorkspace" class="panel" role="tabpanel" aria-labelledby="purchaseTab" hidden><h2>Purchase Files</h2><p class="subtle">Upload full MP3s for the releases in your catalog. The manager names and tags each saved copy, including its artwork. Your original computer file stays unchanged.</p><div id="purchaseFileStatus" class="status" role="status" aria-live="polite">Open this tab to check private storage.</div><div class="purchase-tools"><input id="purchaseFileSearch" type="search" aria-label="Search purchase files" placeholder="Search releases or album tracks"><select id="purchaseFileFilter" aria-label="Filter purchase files" style="width:auto"><option value="all">All releases</option><option value="single">Singles</option><option value="album">Albums</option></select><button id="refreshPurchaseFiles" class="btn" type="button">Refresh files</button></div><p id="purchaseFileCount" class="purchase-count"></p><div id="purchaseFileList" class="purchase-list"></div><p class="help">MP3 only · up to 25 MB per track. Convert WAV files before uploading. Expand an album to upload its individual tracks in order.</p></section>
+<section id="quickReleaseWorkspace" class="panel qr-panel" role="tabpanel" aria-labelledby="quickReleaseTab" hidden>
+  <h2>Release Manager</h2><p class="subtle">Prepare a new single from your Mastering Lab files. Full audio goes to private Cloudflare storage; only the preview and artwork are published as website assets.</p>
+  <form id="qrForm">
+  <div class="qr-files">
+  <label class="qr-drop"><strong>Full mastered MP3</strong><small>Private purchase file · max 25 MB</small><input id="qrMaster" type="file" accept=".mp3,audio/mpeg" required><span id="qrMasterName"></span><audio id="qrMasterAudio" controls preload="metadata" hidden></audio></label>
+  <label class="qr-drop"><strong>29-second preview MP3</strong><small>Public sample · max 1.5 MB</small><input id="qrPreview" type="file" accept=".mp3,audio/mpeg" required><span id="qrPreviewName"></span><audio id="qrPreviewAudio" controls preload="metadata" hidden></audio></label>
+  <label class="qr-drop"><strong>Album artwork</strong><small>JPG, PNG or WEBP · optimized automatically</small><input id="qrCover" type="file" accept="image/jpeg,image/png,image/webp" required><span id="qrCoverName"></span><img id="qrCoverImage" alt="Selected album cover" hidden></label>
+  </div>
+  <div class="fieldrow"><div><label for="qrTitle">Song title</label><input id="qrTitle" required maxlength="250"></div><div><label for="qrArtist">Artist</label><input id="qrArtist" value="Echo Craft" required maxlength="250"></div></div>
+  <div class="fieldrow"><div><label for="qrPrice">Purchase price ($)</label><input id="qrPrice" type="number" min=".50" max="1000" step=".01" value=".99" required></div><div><label for="qrDate">Release date (optional)</label><input id="qrDate" type="date"></div></div>
+  <label for="qrDescription">Description / genre</label><textarea id="qrDescription" maxlength="10000" placeholder="Add genre and release description"></textarea>
+  <div class="fieldrow"><div><label for="qrSpotify">Spotify (optional)</label><input id="qrSpotify" type="url"></div><div><label for="qrApple">Apple Music (optional)</label><input id="qrApple" type="url"></div></div>
+  <label for="qrHyper">HyperFollow (optional)</label><input id="qrHyper" type="url"><p class="help">Do not change HyperFollow or the title after uploading the purchase file without checking its purchase mapping. Existing backend uses these fields as release identity. YouTube Music links are not supported by this catalog API yet.</p>
+  <p class="help">Step 1 creates a hidden catalog entry (preview and artwork are public repository assets, not confidential). Step 2 publishes it only after the private MP3 is verified ready. Published singles enter the existing showcase automatically.</p>
+  <div class="footerActions"><button id="qrStage" class="btn" type="submit">Prepare hidden release &amp; upload MP3</button><button id="qrPublish" class="btn good" type="button" disabled>Publish ready release</button></div>
+  <div id="qrStatus" class="status" role="status" aria-live="polite">Select the three files to begin.</div>
+  <p class="help">If a preparation attempt is interrupted after the hidden entry is created, use Releases &amp; Themes and Purchase Files to finish that entry. This form never replaces existing releases.</p>
+  </form></section>
   <div id="releaseWorkspace" role="tabpanel" aria-labelledby="releaseTab">
   <section class="panel" aria-labelledby="themeChangerTitle" style="margin-bottom:22px">
     <h2 id="themeChangerTitle"><i class="fa-solid fa-palette"></i> Theme Changer</h2>
@@ -518,5 +536,7 @@
 })();
 </script>
 <script src="purchase-files.js?v=20261018-upload-diagnostics2"></script>
+<link rel="stylesheet" href="release-manager.css">
+<script src="release-manager.js" defer></script>
 </body>
 </html>
