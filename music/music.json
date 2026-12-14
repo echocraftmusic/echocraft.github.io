@@ -11,7 +11,8 @@
       "apple": "https://music.apple.com/us/album/a-light-through-darkness-single/1883654531?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825200809853&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:28:20.099Z",
-      "created": "2026-07-10T21:29:28.010Z"
+      "created": "2026-07-10T21:29:28.010Z",
+      "price": 1.49
     },
     {
       "type": "single",
@@ -46,7 +47,8 @@
       "apple": "https://music.apple.com/us/album/beatography-track-1-single/6784866806?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=882557061150&entity=song&callback=iTunesCallback",
       "updated": "2026-07-20T23:43:38.695Z",
-      "created": "2026-07-17T02:05:10.682Z"
+      "created": "2026-07-17T02:05:10.682Z",
+      "price": 1.49
     },
     {
       "type": "single",
@@ -60,7 +62,8 @@
       "apple": "https://music.apple.com/us/album/crosshair-of-noise-single/6770055269?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825200214985&entity=song&callback=iTunesCallback",
       "updated": "2026-07-20T23:43:54.126Z",
-      "created": "2026-07-17T02:03:53.493Z"
+      "created": "2026-07-17T02:03:53.493Z",
+      "price": 1.49
     },
     {
       "type": "single",
@@ -74,7 +77,8 @@
       "apple": "https://music.apple.com/us/album/crown-pon-mi-head-single/1893995826?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825417657049&entity=song&callback=iTunesCallback",
       "updated": "2026-07-20T23:44:14.808Z",
-      "created": "2026-07-17T01:39:07.392Z"
+      "created": "2026-07-17T01:39:07.392Z",
+      "price": 1.49
     },
     {
       "title": "Darker the Berry (Sweeter The Juice)",
@@ -87,7 +91,8 @@
       "apple": "https://music.apple.com/us/album/darker-the-berry-sweeter-the-juice-single/1894016496?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825417651498&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:40:00.167Z",
-      "created": "2026-07-17T01:40:00.167Z"
+      "created": "2026-07-17T01:40:00.167Z",
+      "price": 1.49
     },
     {
       "type": "single",
@@ -119,7 +124,8 @@
       "apple": "https://music.apple.com/us/album/dimples-single/1888379169?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825642888263&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:31:13.704Z",
-      "created": "2026-07-17T01:31:13.705Z"
+      "created": "2026-07-17T01:31:13.705Z",
+      "price": 1.49
     },
     {
       "title": "Don't Judge Me",
@@ -132,7 +138,8 @@
       "apple": "https://music.apple.com/us/album/dont-judge-me-single/1895002093?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825373674838&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:59:21.867Z",
-      "created": "2026-07-17T01:59:21.867Z"
+      "created": "2026-07-17T01:59:21.867Z",
+      "price": 1.49
     },
     {
       "title": "Don't Make Me Angry",
@@ -145,7 +152,8 @@
       "apple": "https://music.apple.com/us/album/dont-make-me-angry-single/1887596838?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825682958797&entity=song&callback=iTunesCallback",
       "updated": "2026-07-10T20:13:11.902Z",
-      "created": "2026-07-10T20:13:11.902Z"
+      "created": "2026-07-10T20:13:11.902Z",
+      "price": 1.49
     },
     {
       "type": "album",
@@ -207,7 +215,8 @@
       "apple": "https://music.apple.com/us/album/echo-echo-single/1893203417?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825417651757&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:41:27.403Z",
-      "created": "2026-07-17T01:41:27.403Z"
+      "created": "2026-07-17T01:41:27.403Z",
+      "price": 1.49
     },
     {
       "title": "FASTER (ULTIMATE VERSION)",
@@ -220,12 +229,13 @@
       "apple": "https://music.apple.com/us/album/faster-ultimate-version-single/1893930817?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825406850642&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:58:11.214Z",
-      "created": "2026-07-17T01:58:11.214Z"
+      "created": "2026-07-17T01:58:11.214Z",
+      "price": 1.49
     },
     {
       "type": "single",
       "title": "He's A Light Through Darkness (CineTrap Mix)",
-      "price": 0.99,
+      "price": 1.49,
       "salePrice": null,
       "saleEnabled": false,
       "artist": "Echo Craft",
@@ -317,7 +327,8 @@
       "apple": "https://music.apple.com/us/album/i-am-the-paladin-single/1883654495?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825200809945&entity=song&callback=iTunesCallback",
       "updated": "2026-07-10T21:31:44.810Z",
-      "created": "2026-07-10T21:31:44.810Z"
+      "created": "2026-07-10T21:31:44.810Z",
+      "price": 1.49
     },
     {
       "title": "I bleed silver and blue",
@@ -330,7 +341,8 @@
       "apple": "https://music.apple.com/us/album/i-bleed-silver-and-blue-single/1883654609?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825200809976&entity=song&callback=iTunesCallback",
       "updated": "2026-07-10T21:32:33.970Z",
-      "created": "2026-07-10T21:32:33.970Z"
+      "created": "2026-07-10T21:32:33.970Z",
+      "price": 1.49
     },
     {
       "type": "single",
@@ -381,7 +393,8 @@
       "apple": "https://music.apple.com/us/album/metal-glass-single/6770054406?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825200216040&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T02:03:13.459Z",
-      "created": "2026-07-17T02:03:13.459Z"
+      "created": "2026-07-17T02:03:13.459Z",
+      "price": 1.49
     },
     {
       "type": "album",
@@ -446,7 +459,7 @@
     {
       "type": "single",
       "title": "Midnight Syndicate",
-      "price": 0.99,
+      "price": 1.49,
       "salePrice": null,
       "saleEnabled": false,
       "artist": "Echo Craft",
@@ -532,7 +545,8 @@
       "apple": "https://music.apple.com/us/album/o-peter-single/1893558198?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825417648351&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:43:09.993Z",
-      "created": "2026-07-17T01:43:09.993Z"
+      "created": "2026-07-17T01:43:09.993Z",
+      "price": 1.49
     },
     {
       "title": "Petty",
@@ -545,7 +559,8 @@
       "apple": "https://music.apple.com/us/album/petty-single/1893226800?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825417646517&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:44:18.768Z",
-      "created": "2026-07-17T01:44:18.768Z"
+      "created": "2026-07-17T01:44:18.768Z",
+      "price": 1.49
     },
     {
       "type": "album",
@@ -610,7 +625,8 @@
       "apple": "https://music.apple.com/us/album/rogue-single/1883654636?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825200809914&entity=song&callback=iTunesCallback",
       "updated": "2026-07-10T21:34:27.914Z",
-      "created": "2026-07-10T21:34:27.914Z"
+      "created": "2026-07-10T21:34:27.914Z",
+      "price": 1.49
     },
     {
       "title": "Sanctuary",
@@ -623,7 +639,8 @@
       "apple": "https://music.apple.com/us/album/sanctuary-single/1893237881?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825417646371&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:45:36.578Z",
-      "created": "2026-07-17T01:45:36.578Z"
+      "created": "2026-07-17T01:45:36.578Z",
+      "price": 1.49
     },
     {
       "type": "single",
@@ -712,7 +729,8 @@
       "apple": "https://music.apple.com/us/album/stickay-single/1894086718?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825417641826&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:51:25.789Z",
-      "created": "2026-07-17T01:51:25.789Z"
+      "created": "2026-07-17T01:51:25.789Z",
+      "price": 1.49
     },
     {
       "type": "album",
@@ -858,7 +876,8 @@
       "apple": "https://music.apple.com/us/album/tasty-tasty-single/1891837298?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825486986965&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:35:57.802Z",
-      "created": "2026-07-17T01:35:57.802Z"
+      "created": "2026-07-17T01:35:57.802Z",
+      "price": 1.49
     },
     {
       "title": "The Darkest Knight",
@@ -871,7 +890,8 @@
       "apple": "https://music.apple.com/us/album/the-darkest-knight-single/1893256004?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825417502660&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:56:25.259Z",
-      "created": "2026-07-17T01:56:25.259Z"
+      "created": "2026-07-17T01:56:25.259Z",
+      "price": 1.49
     },
     {
       "title": "The Fire That Never Dies",
@@ -884,7 +904,8 @@
       "apple": "https://music.apple.com/us/album/the-fire-that-never-dies-single/1893556221?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825417650286&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:42:17.161Z",
-      "created": "2026-07-17T01:42:17.161Z"
+      "created": "2026-07-17T01:42:17.161Z",
+      "price": 1.49
     },
     {
       "title": "The Girl (Black Curly Hair)",
@@ -897,7 +918,8 @@
       "apple": "https://music.apple.com/us/album/the-girl-black-curly-hair-single/1893603292?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825417645459&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:46:30.968Z",
-      "created": "2026-07-17T01:46:30.968Z"
+      "created": "2026-07-17T01:46:30.968Z",
+      "price": 1.49
     },
     {
       "title": "The Man Without Fear",
@@ -910,7 +932,8 @@
       "apple": "https://music.apple.com/us/album/the-man-without-fear-single/1886137661?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825702883863&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:30:09.854Z",
-      "created": "2026-07-17T01:30:09.854Z"
+      "created": "2026-07-17T01:30:09.854Z",
+      "price": 1.49
     },
     {
       "title": "The Mask I Wear",
@@ -923,7 +946,8 @@
       "apple": "https://music.apple.com/us/album/the-mask-i-wear-single/1893237831?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825417644483&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:48:00.958Z",
-      "created": "2026-07-17T01:48:00.958Z"
+      "created": "2026-07-17T01:48:00.958Z",
+      "price": 1.49
     },
     {
       "title": "The Storm Of The Barbarian",
@@ -936,7 +960,8 @@
       "apple": "https://music.apple.com/us/album/the-storm-of-the-barbarian-single/1895181655?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825373671509&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T02:00:03.398Z",
-      "created": "2026-07-17T02:00:03.398Z"
+      "created": "2026-07-17T02:00:03.398Z",
+      "price": 1.49
     },
     {
       "title": "The Trickster's Grin",
@@ -949,7 +974,8 @@
       "apple": "https://music.apple.com/us/album/the-tricksters-grin-single/1888621904?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825642787726&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:31:57.411Z",
-      "created": "2026-07-17T01:31:57.411Z"
+      "created": "2026-07-17T01:31:57.411Z",
+      "price": 1.49
     },
     {
       "type": "single",
@@ -963,7 +989,8 @@
       "apple": "https://itunes.apple.com/lookup?upc=881864143689&entity=song&callback=iTunesCallback",
       "itunes": "",
       "updated": "2026-09-04T09:37:33.329Z",
-      "created": "2026-09-04T09:36:27.426Z"
+      "created": "2026-09-04T09:36:27.426Z",
+      "price": 1.49
     },
     {
       "title": "Unstoppable (Say My Name)",
@@ -976,7 +1003,8 @@
       "apple": "https://music.apple.com/us/album/unstoppable-say-my-name-single/1892397126?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825486987009&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:34:39.502Z",
-      "created": "2026-07-17T01:34:39.502Z"
+      "created": "2026-07-17T01:34:39.502Z",
+      "price": 1.49
     },
     {
       "title": "Wait Till It's Real",
@@ -989,7 +1017,8 @@
       "apple": "https://music.apple.com/us/album/wait-till-its-real-single/1887635864?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825682958919&entity=song&callback=iTunesCallback",
       "updated": "2026-07-10T19:58:21.335Z",
-      "created": "2026-07-10T19:58:21.335Z"
+      "created": "2026-07-10T19:58:21.335Z",
+      "price": 1.49
     },
     {
       "title": "Watcher (Strings Mix)",
@@ -1002,7 +1031,8 @@
       "apple": "https://music.apple.com/us/album/watcher-strings-mix-single/1886210717?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825702883870&entity=song&callback=iTunesCallback",
       "updated": "2026-07-10T21:35:25.746Z",
-      "created": "2026-07-10T21:35:25.746Z"
+      "created": "2026-07-10T21:35:25.746Z",
+      "price": 1.49
     },
     {
       "title": "What A Time To Be Alive",
@@ -1015,12 +1045,13 @@
       "apple": "https://music.apple.com/us/album/what-a-time-to-be-alive-single/1889524017?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825628254983&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:32:48.985Z",
-      "created": "2026-07-17T01:32:48.985Z"
+      "created": "2026-07-17T01:32:48.985Z",
+      "price": 1.49
     },
     {
       "type": "single",
       "title": "What a Time to be Alive (UAB Mix)",
-      "price": 0.99,
+      "price": 1.49,
       "salePrice": null,
       "saleEnabled": false,
       "artist": "Echo Craft",
@@ -1049,7 +1080,8 @@
       "apple": "https://music.apple.com/us/album/why-you-so-mean-single/1893238061?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825417640027&entity=song&callback=iTunesCallback",
       "updated": "2026-07-17T01:52:16.554Z",
-      "created": "2026-07-17T01:52:16.554Z"
+      "created": "2026-07-17T01:52:16.554Z",
+      "price": 1.49
     },
     {
       "title": "Wind it like a clock",
@@ -1062,7 +1094,8 @@
       "apple": "https://music.apple.com/us/album/wind-it-like-a-clock-single/1883654549?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=825200809983&entity=song&callback=iTunesCallback",
       "updated": "2026-07-10T21:33:29.130Z",
-      "created": "2026-07-10T21:33:29.130Z"
+      "created": "2026-07-10T21:33:29.130Z",
+      "price": 1.49
     },
     {
       "type": "album",
@@ -1136,7 +1169,8 @@
       "apple": "https://music.apple.com/us/album/your-perspective-single/6792829269?uo=4",
       "itunes": "https://itunes.apple.com/lookup?upc=882159379196&entity=song&callback=iTunesCallback",
       "updated": "2026-07-23T16:07:37.641Z",
-      "created": "2026-07-23T16:04:51.387Z"
+      "created": "2026-07-23T16:04:51.387Z",
+      "price": 1.49
     }
   ]
 }

@@ -66,7 +66,7 @@
   <label class="qr-drop"><strong>Album artwork</strong><small>JPG, PNG or WEBP · optimized automatically</small><input id="qrCover" type="file" accept="image/jpeg,image/png,image/webp" required><span id="qrCoverName"></span><img id="qrCoverImage" alt="Selected album cover" hidden></label>
   </div>
   <div class="fieldrow"><div><label for="qrTitle">Song title</label><input id="qrTitle" required maxlength="250"></div><div><label for="qrArtist">Artist</label><input id="qrArtist" value="Echo Craft" required maxlength="250"></div></div>
-  <div class="fieldrow"><div><label for="qrPrice">Purchase price ($)</label><input id="qrPrice" type="number" min=".50" max="1000" step=".01" value=".99" required></div><div><label for="qrDate">Release date (optional)</label><input id="qrDate" type="date"></div></div>
+  <div class="fieldrow"><div><label for="qrPrice">Purchase price ($)</label><input id="qrPrice" type="number" min=".50" max="1000" step=".01" value="1.49" required></div><div><label for="qrDate">Release date (optional)</label><input id="qrDate" type="date"></div></div>
   <label for="qrDescription">Description / genre</label><textarea id="qrDescription" maxlength="10000" placeholder="Add genre and release description"></textarea>
   <div class="fieldrow"><div><label for="qrSpotify">Spotify (optional)</label><input id="qrSpotify" type="url"></div><div><label for="qrApple">Apple Music (optional)</label><input id="qrApple" type="url"></div></div>
   <label for="qrHyper">HyperFollow (optional)</label><input id="qrHyper" type="url"><p class="help">Do not change HyperFollow or the title after uploading the purchase file without checking its purchase mapping. Existing backend uses these fields as release identity. YouTube Music links are not supported by this catalog API yet.</p>
@@ -345,7 +345,7 @@
   $('christmasSchedule').onclick=()=>{$('publicationStatus').value='scheduled';$('scheduledLocal').value='2026-10-31T00:00';$('releaseDate').value='2026-10-31';updatePreview();};
   async function loadCatalog(){try{catalog=(await api('/api/catalog')).items||[];$('existingRelease').replaceChildren(new Option('New release',''));catalog.forEach((item,i)=>$('existingRelease').add(new Option(`${item.title} (${item.publicationStatus||'published'})`,String(i))));}catch{}}
   $('existingRelease').onchange=()=>{
-    if($('existingRelease').value===''){originalTitle='';tracks=[];fields.forEach(id=>$(id).value=id==='artist'?'Echo Craft':id==='type'?'single':id==='publicationStatus'?'published':id==='saleEnabled'?'false':'');}
+    if($('existingRelease').value===''){originalTitle='';tracks=[];fields.forEach(id=>$(id).value=id==='artist'?'Echo Craft':id==='type'?'single':id==='publicationStatus'?'published':id==='saleEnabled'?'false':id==='price'?'1.49':'');}
     else{const item=catalog[Number($('existingRelease').value)];originalTitle=item.title;fields.forEach(id=>$(id).value=item[id]??(id==='publicationStatus'?'published':id==='saleEnabled'?'false':''));tracks=(item.tracks||[]).map(t=>({...t}));}
     previewAssetId='';coverAssetId='';singlePreview=catalog.find(item=>item.title===originalTitle)?.preview||'';selectedPreview=null;selectedCover=null;$('previewFile').value='';$('coverFile').value='';renderTracks();updatePreview();cardSample().catch(e=>toast(e.message,true));
   };
