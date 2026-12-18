@@ -142,6 +142,27 @@
       "price": 1.49
     },
     {
+      "type": "single",
+      "title": "Don't Judge Me (Living Colour Tribute)",
+      "price": 1.49,
+      "salePrice": null,
+      "saleEnabled": false,
+      "artist": "Echo Craft",
+      "releaseDate": "2026-12-18",
+      "cover": "music/covers/258d40a7-f0d4-476b-8e70-70f2ba83dce8-don-t-judge-me-living-colour-tribute.jpg",
+      "preview": "music/previews/online/8d5efc71-ba69-47de-a048-f2ca3fba4ced-don-t-judge-me-living-colour-tribute.mp3",
+      "description": "A tribute to one of my favorite rock bands known as Living Colour - The song was made in all respect and love for this band.",
+      "publicationStatus": "draft",
+      "scheduledLocal": "",
+      "publishAt": null,
+      "hyperfollow": "",
+      "spotify": "",
+      "apple": "",
+      "itunes": "",
+      "created": "2026-12-18T05:59:31.540Z",
+      "updated": "2026-12-18T05:59:31.540Z"
+    },
+    {
       "title": "Don't Make Me Angry",
       "artist": "Echo Craft",
       "releaseDate": "",
